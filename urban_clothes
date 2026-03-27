@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Urban Clothes</title>
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #EDBF5F;
+}
+
+h1 {
+    font-size: 80px;
+    color: black;
+    font-family: Impact, Arial;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+.productos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* importante */
+}
+}
+
+.producto {
+    background: white;
+    border: 1px solid black;
+    padding: 15px;
+    width: 200px;
+}
+
+.producto img {
+    width: 50%;
+}
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: gray;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Urban Clothes</h1>
+
+<p>Aquí puedes encontrar ropa o diseñarla tú mismo</p>
+
+<button onclick="mensaje()">EXIT</button>
+
+<h2>PANTALONES</h2>
+<div class="productos">
+    <div class="producto">
+        <img src="pantalon.jpg">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="14.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="15.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="16.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="17.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="18.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="19.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="20.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="21.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="22.PNG"</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="23.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="24.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="68.PNG">
+        <p>Pantalón negro</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+
+
+
+<h2>SUDADERAS</h2>
+<div class="productos">
+    <div class="producto">
+        <img src="sudadera.jpg">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="2.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="39.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="40.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="54.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="55.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="56.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+<div class="productos">
+    <div class="producto">
+        <img src="64.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="65.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="66.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="67.PNG">
+        <p>Sudadera noxxy</p>
+        <p>25€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+
+
+<h2>GORRAS</h2>
+<div class="productos">
+    <div class="producto">
+        <img src="gorra.jpg">
+        <p>Gorra noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="51.PNG">
+        <p>Gorra noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="52.PNG">
+        <p>Gorra noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="53.PNG">
+        <p>Gorra noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<h2>CAMISETAS</h2>
+<div class="productos">
+    <div class="producto">
+        <img src="camiseta.jpg">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="30.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="31.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+<div class="productos">
+    <div class="producto">
+        <img src="32.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="41.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<h2>OUTFITS</h2>
+
+<div class="productos">
+    <div class="producto">
+        <img src="3.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="4.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="5.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+
+<div class="productos">
+    <div class="producto">
+        <img src="10.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="11.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="25.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="27.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+<div class="productos">
+    <div class="producto">
+        <img src="28.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="29.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="46.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="47.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="48.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="49.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="50.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+<div class="productos">
+    <div class="producto">
+        <img src="Captura.PNG">
+        <p>Camiseta noxxy</p>
+        <p>20€</p>
+        <button>Comprar</button>
+    </div>
+</div>
+
+
+
+<script>
+function mensaje() {
+    alert("¿Seguro que quieres salir?");
+}
+</script>
+
+</body>
+</html>
